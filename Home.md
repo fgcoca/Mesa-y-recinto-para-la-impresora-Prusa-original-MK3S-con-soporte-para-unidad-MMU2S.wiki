@@ -22,22 +22,14 @@ En la relación siguiente vemos todo el material necesario para construir la mes
 
 | Capitulo | Nombre  |
 |-------|---------|
-| 1 | [Fase 1: Construcción de la mesa inferior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-1:-Construcci%C3%B3n-de-la-mesa-inferior) |
-| 2 | [Fase 2: Fuente de alimentación](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-2:-Fuente-de-alimentaci%C3%B3n) |
-| 3 | [Fase 3: Tapa superior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-3:-Tapa-superior) |
-| 4 | [Fase 4: Brazo soporte de la tapa superior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-4:-Brazo-soporte-de-la-tapa-superior) |  
-| 5 | [Fase 5: Bisagras, apoyo y casquillo de centrado](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-5:-Bisagras,-apoyo-y-casquillo-de-centrado) |  
-| 6 | [Fase 6: Panel de poliestireno posterior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-6:-Panel-de-poliestireno-posterior) |  
-| 7 | [Fase 7: Marco en U superior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-7:-Marco-en-U-superior) |  
-| 8 | [Fase 8: Colocar las ventanas de poliestireno y el marco en U](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-8:-Colocar-las-ventanas-de-poliestireno-y-el-marco-en-U) |  
-| 9 | [Fase 9: Colocar tapa superior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-9:-Colocar-tapa-superior) |  
-| 10 | []() |  
-| 11 | []() |  
-| 12 | []() |  
-| 13 | []() |  
+| 1 | [Construcción](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Construcci%C3%B3n) |
+| 2 | []() |  
+| 3 | []() |  
+| 4 | []() |  
 | 5 | []() |  
-| 5 | []() |  
-| 5 | []() |  
+| 6 | []() |  
+| 7 | []() |  
+| 8 | []() |  
 
 
 # Autor
