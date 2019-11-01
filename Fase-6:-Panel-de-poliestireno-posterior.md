@@ -2,9 +2,8 @@
 
 ***
 
-| Cant. | Nombre/Descripción	|  
-| -- | -- | -- |  
-
+| Cant. | Nombre/Descripción |   
+| -- | -- |  
 1 | Una lámina de poliestireno transparente de 440 × 473 x 3 mm |   
 
 Vamos a preparar la lámina posterior de poliestireno transparente tal y como se describe en el tutorial.  
