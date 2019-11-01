@@ -31,4 +31,5 @@ Tras taladrar un agujero de 12 mm de diámetro en la mesa inferior a 120 mm desd
 ![F2b](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase2-montaje-superior.png)
 
  * Montaje final   
+Colocamos la cubierta de la fuente de alimentación con la etiqueta "PRUSA" y esta fase está finalizada.    
 ![F2c](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase2-montaje-final.png)
