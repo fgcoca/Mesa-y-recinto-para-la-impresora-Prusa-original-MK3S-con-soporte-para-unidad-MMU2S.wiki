@@ -6,13 +6,12 @@ En mi caso vamos a describir el procedimiento para el caso de la fuente de alime
 
 ***
 
-| Cant. | Nombre/Descripción	| Archivo con las piezas 3D necesarias
-| -- | -- | -- |								
-	
-1 | Prusa_MMU_enclosure_PSU_holder black | Prusa_MMU_enclosure_11_black.3mf |
-1 | Prusa_MMU_enclosure_frame_brace black | Prusa_MMU_enclosure_11_black.3mf |
-1 | Prusa_MMU_enclosure_cable_tube | Prusa_MMU_enclosure_11_black.3mf |
-5 | Tornillos  4.4 x 20 autoroscantes | -- |
+| Cant. | Nombre/Descripción	| Archivo con las piezas 3D necesarias  
+| -- | -- | -- |  
+1 | Prusa_MMU_enclosure_PSU_holder black | Prusa_MMU_enclosure_11_black.3mf |  
+1 | Prusa_MMU_enclosure_frame_brace black | Prusa_MMU_enclosure_11_black.3mf |  
+1 | Prusa_MMU_enclosure_cable_tube | Prusa_MMU_enclosure_11_black.3mf |  
+5 | Tornillos  4.4 x 20 autoroscantes | -- |  
 
 # Imagen del material de la fase
 
