@@ -26,6 +26,9 @@
 
 ***
 
-En las imágenes vemos el aspecto una vez finalizada la fase
+En las imágenes siguientes vemos el aspecto una vez finalizada la fase  
+ * Vista superior
+![F1a](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase1-montaje.png)
 
- ![F1a](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase1-montaje.png) | ![F1b](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase1-montaje1.png) 
+ * Vista fronta 
+![F1b](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase1-montaje1.png)
