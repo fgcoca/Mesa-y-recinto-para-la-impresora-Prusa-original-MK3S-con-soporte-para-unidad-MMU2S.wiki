@@ -219,24 +219,112 @@ El aspecto una vez colocada la tapa es el de la imagen siguiente.
 ![F9a](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase9.png)
 
 ***
+# Fase 10: Colocar las puertas  
+Las láminas de poliestireno que tenemos son de  220 × 505 mm y no se necesitan piezas impresas para finalizar este proceso. Haremos 4 taladros de 3.5 mm de diámetro a 1 cm de las esquinas superior e inferior para sujetar las láminas de poliestireno a las bisagras evitando pegarlas.  
 
+## Material para la fase
 
+| Cant. | Nombre/Descripción	| 
+| -- | -- |  
+2 | Láminas de poliestireno de 220 × 505 mm |    
+4 | Tornillos M3 x 10 |    
+4 | Tuercas M3 |    
+
+## Aspecto final
+
+![F10a](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase10.png)
+
+***
+# Fase 11: Montar el Búfer para el filamento  
+Es necesario eliminar los dos espaciadores marcados con 1 y mover el espaciador central izquierdo marcado con 2 a la esquina derecha libre, tal y como se observa en la imagen siguiente.   
+
+![Pr](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase11-Proceso-buffer.png)  
+
+Colocamos en el centro a izquierda y derecha los nuevos espaciadores (Prusa_MMU_enclosure_s-buffer-spacer). El aspecto del búfer una vez realizados los cambios lo tenemos en las imágenes siguientes.   
+
+| Izquierda | Derecha	|   
+| -- | -- |   
+| ![I](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase11-Proceso-buffer-I.png) | ![D](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase11-Proceso-buffer-D.png) | 
 
 ## Material para la fase
 
 | Cant. | Nombre/Descripción	| Archivo con las piezas 3D necesarias  
 | -- | -- | -- |  
-1 |  |  |  
-1 |  |  |  
-1 |  |  |  
-5 |  | -- |  
-
+2 | Prusa_MMU_enclosure_s-buffer-spacer | Prusa_MMU_enclosure_4.3mf |  
+1 | Búfer previamente montado | -- |  
+	
 ## Imagen del material de la fase
 
-![Material]()
+![Material](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase11-materiales.png)
+
+## Aspecto final  
+Una vez reemplazados los espaciadores, colocamos el búfer en el centro de la tapa superior alineando el borde posterior del búfer con el borde posterior de la tapa.   
+El aspecto final de esta fase se ve en la imágene siguiente.
+
+![Fxa](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase11-montaje.png)
+
+***
+# Fase 12: Montar los portacarretes   
+Colocamos los soportes marcados con números a 20 mm del borde frontal de la cubierta superior y los fijamos con seis tornillos de 4.4 x 20 autoroscantes. Insertamos un tubo en el centro de cada soporte cilíndrico impreso en 3D.  
+
+## Material para la fase
+
+| Cant. | Nombre/Descripción	| Archivo con las piezas 3D necesarias  
+| -- | -- | -- |  
+1 | Prusa_MMU_enclosure_spool_holder_1-2 | Prusa_MMU_enclosure_9.3mf y Prusa_MMU_enclosure_10.3mf |  
+1 | Prusa_MMU_enclosure_spool_holder_3 | Prusa_MMU_enclosure_9.3mf y Prusa_MMU_enclosure_10.3mf |  
+1 | Prusa_MMU_enclosure_spool_holder_4-5 | Prusa_MMU_enclosure_9.3mf y Prusa_MMU_enclosure_10.3mf |  
+5 | Prusa_MMU_enclosure_spool_center | Prusa_MMU_enclosure_9.3mf y Prusa_MMU_enclosure_10.3mf |  
+6 | Tornillos  4.4 x 20 autoroscantes | -- |  
+5 | Tubos aluminio (cogemos 5 de los portacarretes originales) | -- | 
+	
+## Imagen del material de la fase
+
+![Material](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase12-materiales.png)
 
 ## Aspecto final
 
-![Fxa]()
+![Fxa](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase12-montaje.png)
 
+***
+
+# Fase 13: Soporte de cable de cama caliente a 60 grados  
+Con el soporte por defecto para los cables de la cama caliente estos chocarán contra el panel de poliestireno posterior, por lo que se recomienda cambiar esta cubierta por otra ([descarga](https://www.thingiverse.com/thing:2890592)) en la que los cables se conectan en un ángulo de 60 grados ahorrando espacio exterior y evitando el choque.  
+ 
+## Imagen del material de la fase
+
+![Material](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase13-materiales.png)
+
+## Aspecto final  
+El aspecto una vez cambiado el soporte es el de la imagen.  
+
+![F13a](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase13-montaje.png)
+
+***
+
+# Fase 14: Colocar la impresora e introducir los filamentos  
+
+Colocamos la impresora de forma que el borde de la caja del display actúe como tope de la puerta. Debe quedar como en la imagen siguiente.  
+ 
+![Coloca](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase14-posicion.png)   
+
+Con ayuda de un cutter o herramienta similar muy afilada cortamos a los tubos de PTFE una longitud de 12 cm a cada uno, teniendo mucho cuidado de que el corte quede limpio y sin rebabas que puedan impedir el deslizamiento correcto del filamento. 
+Colocamos los tubos de PTFE en la unidad MMU2S y los pasamos por los agujeros del panel posterior. El orden es el que se muestra en la imagen a continuación.   
+
+![Tubos](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase14-PTFE-MMU2S.png)  
+
+Ahora colocamos cada tubo PTFE en su lugar correspondiente del búfer sin olvidar apretar los tornillos para evitar que se salgan de su lugar. Debe quedar cómo en la imagen siguiente.  
+
+![Tubos2](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase14-PTFE-Buffer.png)
+
+***
+# Fase 15: Colocar las bobinas de filamento y el trabajo está acabado  
+
+En la imagen siguiente vemos la mesa con su recinto totalmente acabada y con la tapa abierta.
+
+![Abierta](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase15-abierta.png)   
+
+Y en esta otra la vemos con la tapa cerrada.
+
+![cerrado](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/minis/Fase15-cerrada.png)
 
