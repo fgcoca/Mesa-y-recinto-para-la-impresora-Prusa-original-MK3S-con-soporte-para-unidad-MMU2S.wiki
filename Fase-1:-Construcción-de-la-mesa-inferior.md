@@ -2,7 +2,7 @@
 
 ***
 
-| Cantidad | Nombre/Descripción	| Archivo con las piezas 3D necesarias
+| Cant. | Nombre/Descripción	| Archivo con las piezas 3D necesarias
 | -- | -- | -- |								
 1 | Prusa_MMU_enclosure_corner_bottom_front_right | Prusa_MMU_enclosure_1.3mf |
 1 | Prusa_MMU_enclosure_corner_bottom_front_left | Prusa_MMU_enclosure_1.3mf |
