@@ -25,8 +25,20 @@ En la relación siguiente vemos todo el material necesario para construir la mes
 | 1 | [Fase 1: Construcción de la mesa inferior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-1:-Construcci%C3%B3n-de-la-mesa-inferior) |
 | 2 | [Fase 2: Fuente de alimentación](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-2:-Fuente-de-alimentaci%C3%B3n) |
 | 3 | [Fase 3: Tapa superior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-3:-Tapa-superior) |
-| 4 | []() |
-| 5 | []() |
+| 4 | [Fase 4: Brazo soporte de la tapa superior](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Fase-4:-Brazo-soporte-de-la-tapa-superior) |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+| 5 | []() |  
+
 
 # Autor
 
