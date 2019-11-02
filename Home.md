@@ -31,7 +31,6 @@ En la relación siguiente vemos todo el material necesario para construir la mes
 | 7 | []() |  
 | 8 | []() |  
 
-
 # Autor
 
 [Federico Coca Caba](https://github.com/fgcoca)
