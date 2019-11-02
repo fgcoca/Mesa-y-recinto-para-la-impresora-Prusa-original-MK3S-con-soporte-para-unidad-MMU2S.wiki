@@ -24,7 +24,7 @@ En la relación siguiente vemos todo el material necesario para construir la mes
 |-------|---------|
 | 1 | [Construcción](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Construcci%C3%B3n) |
 | 2 | [Refuerzos](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Refuerzos) |  
-| 3 | []() |  
+| 3 | [Mejoras](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/wiki/Mejoras) |  
 | 4 | []() |  
 | 5 | []() |  
 | 6 | []() |  
