@@ -19,13 +19,28 @@ Y en esta otra la vista superior de la misma.
 [[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/images/minis/L-vista-superior.png]]    
 El aspecto de este refuerzo una vez colocado lo vemos en las imágenes siguientes.  
 [[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/images/minis/L-colocada.png]]  [[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/images/minis/L-colocada-vista-inferior.png]]   
-## Diseño en [FreeCAD](https://www.freecadweb.org/)  
-Si te ha gustado el diseño o necesitas modificarlo puedes descargarte el original desde el enlace [Refuerzos para las patas de la mesa](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/src/piezas.FCStd)  
-## Archivos STL  
+
+# Refuerzo para el marco en U  
+En este caso se trata de poner una traviesa que mantenga la distancia entre los dos laterales del marco y que a su vez sea muy sencilla de quitar para cuando tenemos que hacer manipulaciones en la impresora.  
+Los materiales necesarios los vemos en la imagen siguiente.  
+[[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Traviesa/images/minis/Material.png]]  
+Y el aspecto una vez colocada en su lugar es el de la imagen siguiente.  
+[[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Traviesa/images/minis/Montaje.png]]  
+
+# Diseños en [FreeCAD](https://www.freecadweb.org/)    
+Si te ha gustado el diseño o necesitas modificarlo puedes descargarte el original desde los enlaces siguientes:  
+* [Refuerzos para las patas de la mesa](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/src/piezas.FCStd)   
+* [Traviesa](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Traviesa/scr/Traviesa.fcstd)   
+# Archivos STL  
 Si por el contrario tan solo necesitas los archivos para imprimirlos en la tabla te dejo los enlaces para que te los descargues.  
--- | --  
-Escuadra | [Descargar](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/stl/escuadra.stl)  
-Refuerzo en L | [Descargar](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/stl/esquina.stl)  
 
+| Archivo | Enlace |  
+| ------- | ------ |  
+| Escuadra | [Descargar](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/stl/escuadra.stl) |  
+| Refuerzo en L | [Descargar](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Patas-mesa/stl/esquina.stl)|  
+| Lateral izquierdo traviesa | Descarga](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Traviesa/stl/lateral-I.stl) |  
+| Parte central traviesa | Descarga](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Traviesa/stl/Central.stl) |  
+| Lateral derecho traviesa | Descarga](https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Refuerzos/Traviesa/stl/lateral-D.stl) |  
 
-
+   
+  
