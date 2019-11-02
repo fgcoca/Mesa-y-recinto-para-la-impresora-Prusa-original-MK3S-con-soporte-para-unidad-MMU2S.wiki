@@ -10,4 +10,7 @@ El soporte ensamblado lo vemos en la imagen siguiente.
 Y el montaje del mismo en la siguiente.  
 [[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/Mejoras/SoporteM6-PTFE-MMU2/images/Montaje.png]]  
 
-Indicar a titulo informativo que desde que instale el sistema no se ha soltado ningún tubo.
+Indicar a titulo informativo que desde que instale el sistema no se ha soltado ningún tubo.  
+
+# Selector de material de la unidad MMU2S  
+
