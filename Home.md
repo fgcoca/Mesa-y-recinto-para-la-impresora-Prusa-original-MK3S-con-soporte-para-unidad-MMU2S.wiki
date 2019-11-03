@@ -1,4 +1,6 @@
 Bienvenido a la wiki de descripción del proceso de montaje y creación de mejoras para para la mesa y recinto de la impresora Prusa original MK3S con soporte para unidad MMU2S.  
+El aspecto de la mesa recinto una vez finalizada lo podemos apreciar en la imagen siguiente.  
+[[https://github.com/fgcoca/Mesa-y-recinto-para-la-impresora-Prusa-original-MK3S-con-soporte-para-unidad-MMU2S/blob/master/imagenes/Tuneada.png]]  
 
 # Resumen del material necesario
 En la relación siguiente vemos todo el material necesario para construir la mesa y el recinto.  
